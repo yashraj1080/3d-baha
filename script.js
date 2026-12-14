@@ -143,6 +143,7 @@
       '#sec-sponsors',
       '#sec-gallery',
       '#sec-contact',
+      '#sec-support',
       '#sec-countdown',
     ].map(sel => document.querySelector(sel)).filter(Boolean);
     const dots = Array.from(document.querySelectorAll('.sd'));
