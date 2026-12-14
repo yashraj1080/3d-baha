@@ -1073,8 +1073,19 @@ h1, h2, h3, h4, h5, h6 { font-family: var(--f-head); line-height: 1.1; }
 .spon-card:hover { background: rgba(255,255,255,0.03); }
 .title-card { background: rgba(255,255,255,0.02); }
 .sc-tier { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--red); margin-bottom: 1.5rem; }
-.sc-logo-wrap { height: 85px; width: 100%; display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem; }
-.sc-logo { max-height: 100%; max-width: 85%; object-fit: contain; }
+.sc-logo-wrap {
+  height: 110px;
+  width: 100%;
+  max-width: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  padding: 0.9rem 1.2rem;
+  background: #f3f3f3;
+  border-radius: 14px;
+}
+.sc-logo { max-height: 100%; max-width: 100%; object-fit: contain; }
 .sc-name { font-size: 1.3rem; font-weight: 700; color: var(--white); font-family: var(--f-head); }
 
 .sponsor-cta { text-align: center; margin-bottom: 8rem; }
@@ -1747,3 +1758,7 @@ h1, h2, h3, h4, h5, h6 { font-family: var(--f-head); line-height: 1.1; }
   .countdown-tagline { letter-spacing: 0.1em; gap: 0.5rem; }
   .cd-rule { width: 28px; }
 }
+
+
+/* Raptor 12 event gallery */
+.raptor12-gallery .gcard:nth-child(n+7) { aspect-ratio: 4 / 3; }
